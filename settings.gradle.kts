@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "P6"
+rootProject.name = "SharedPreference"
 include(":app")
  

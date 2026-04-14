@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">SharedPreference</string>
+    <string name="shared_preference_demo">Shared Preference Demo</string>
+    <string name="enter_your_name">Enter your name</string>
+    <string name="save_name">Save Name</string>
+    <string name="show_saved_name">Show Saved Name</string>
+    <string name="no_name_saved">No Name Saved</string>
+</resources>
